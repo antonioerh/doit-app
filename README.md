@@ -22,7 +22,7 @@ Doit is a web-based task management application that allows users to create, tra
 
 ## File Structure
 ```text
-doit-task-manager/
+doit-app/
 ├── instance/
 │   └── database.db  # SQLite database (Local only)
 ├── static/          # CSS, JS, Images
