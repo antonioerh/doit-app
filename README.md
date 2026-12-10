@@ -1,5 +1,5 @@
 # Doit
-A task management web application.
+A task management web application, built with Flask, Javascript, and SQLite.
 
 ## Description:
 Doit is a web-based task management application that allows users to create, track, and complete their daily tasks efficiently.
